@@ -7,13 +7,13 @@
 //   are not intercepted.
 // The pinned files are also fetched at install: on the first visit the page loads them before this worker takes over.
 // Bump CACHE on every release.
-const CACHE = 'atlas-v2';
+const CACHE = 'atlas-v3';
 const LIBS = [
   'https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js',
   'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js',
   ...['firebase-app.js', 'firebase-auth.js', 'firebase-firestore.js'].map(f => 'https://www.gstatic.com/firebasejs/10.7.1/' + f)
 ];
-const SHELL = ['./', './world.json', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
+const SHELL = ['./', './world.json', './regions.json', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 const PINNED = ['https://cdn.jsdelivr.net/npm/d3@7.9.0/', 'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/',
   'https://www.gstatic.com/firebasejs/10.7.1/'];
 const SCOPE = new URL('./', location).href;
