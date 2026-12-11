@@ -8,7 +8,7 @@
 // The pinned Firebase SDK files are also kept at install: on the first visit the page loads them before this worker
 // takes over, so keeping them only as they load left the app without them offline (23 Nov 2026).
 // Bump CACHE on every release.
-const CACHE = 'wanderlust-shell-v2';
+const CACHE = 'wanderlust-shell-v3';
 const SDK = ['firebase-app.js', 'firebase-auth.js', 'firebase-firestore.js'].map(f => 'https://www.gstatic.com/firebasejs/10.7.1/' + f);
 const SHELL = ['./', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const PINNED = ['https://www.gstatic.com/firebasejs/10.7.1/', 'https://unpkg.com/leaflet@1.9.4/'];
