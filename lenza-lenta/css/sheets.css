@@ -88,6 +88,7 @@
 .fish-img.sil { filter: brightness(0) saturate(0); }
 .fish-img.sil.ready { opacity: .26; }
 .btn.dim { opacity: .78; }
+.chip.dim { opacity: .72; filter: grayscale(.6); }
 .btn.nope { animation: ui-shake .32s ease; }
 .btn .price { color: inherit; }
 .btn.ghost .price { color: #8a5a0e; }
