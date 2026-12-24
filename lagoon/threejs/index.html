@@ -2,7 +2,44 @@
 <html class="staticrypt-html">
     <head>
         <meta charset="utf-8" />
-    <style>.staticrypt-content .staticrypt-page{padding-top:calc(8% + env(safe-area-inset-top))}</style>
+    <!-- lock look -->
+    <style>:root{--lock-icon:url("/lagoon/icons/icon-180.png")}</style>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <style>
+      /* Password page in the look of the site's home (dark glass, orange). Source: _lock/head.html in the site repo */
+      html.staticrypt-html{color-scheme:dark;background:#0b0d12}
+      /* Home screen app: without this a short page leaves an empty band at the bottom (WebKit 301108) */
+      @media (display-mode:standalone){html.staticrypt-html{min-height:min(100lvh,calc(100% + env(safe-area-inset-top,0px)))}}
+      body.staticrypt-body{color:#f2efea;font:400 14px/1.45 "Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+      .staticrypt-body::before{content:"";position:fixed;inset:-20%;z-index:-1;filter:blur(60px);background:
+        radial-gradient(40% 30% at 22% 78%,#3b2a20 0%,transparent 70%),radial-gradient(35% 28% at 78% 18%,#202a38 0%,transparent 70%),
+        radial-gradient(30% 45% at 60% 70%,rgba(242,137,75,.22) 0%,transparent 70%),linear-gradient(180deg,#1a2130,#0b0d12)}
+      .staticrypt-body .staticrypt-content{background:none;margin:0;font-family:inherit}
+      .staticrypt-body .staticrypt-page{width:auto;max-width:432px;min-height:100%;padding:max(24px,calc(env(safe-area-inset-top) + 16px)) 16px max(24px,env(safe-area-inset-bottom));display:flex;align-items:center}
+      .staticrypt-body .staticrypt-form{flex:1;min-width:0;max-width:none;margin:0;padding:32px 24px 24px;border-radius:22px;color:inherit;background:rgba(20,23,31,.58);border:1px solid rgba(255,255,255,.08);
+        -webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06);animation:lock-in .55s cubic-bezier(.2,.9,.25,1.15) both}
+      .staticrypt-body .staticrypt-instructions{margin:0 0 22px;color:rgba(236,231,224,.64)}
+      .staticrypt-body .staticrypt-instructions p{margin:0}
+      .staticrypt-body .staticrypt-instructions::before{content:"";display:block;width:72px;height:72px;margin:0 auto 18px;border-radius:19px;background:#f2894b var(--lock-icon) center/cover;box-shadow:0 0 0 1px rgba(255,255,255,.15),0 10px 26px rgba(0,0,0,.4)}
+      .staticrypt-body .staticrypt-title{margin:0 0 6px!important;font-size:26px;line-height:1.15;letter-spacing:-.6px;font-weight:600;color:#f2efea;text-wrap:balance}
+      .staticrypt-body .staticrypt-hr{display:none}
+      .staticrypt-body .staticrypt-password-container{margin:0 0 14px;border-radius:14px;background:rgba(28,32,42,.66);border:1px solid rgba(255,255,255,.15);transition:border-color .2s,box-shadow .2s}
+      .staticrypt-body .staticrypt-password-container:focus-within{border-color:#f2894b;box-shadow:0 0 0 3px rgba(242,137,75,.25)}
+      .staticrypt-body .staticrypt-form input#staticrypt-password{height:50px;padding:0 48px 0 16px;background:none;color:#f2efea;font:inherit;font-size:16px;border-radius:14px}
+      .staticrypt-body #staticrypt-password::placeholder{color:rgba(236,231,224,.5)}
+      .staticrypt-body .staticrypt-toggle-password-visibility{filter:invert(1);opacity:.6;box-sizing:content-box}
+      .staticrypt-body label.staticrypt-remember{margin:0 0 18px;min-height:28px;gap:12px;text-align:left;cursor:pointer;color:rgba(236,231,224,.8)}
+      .staticrypt-body .staticrypt-remember input[type="checkbox"]{width:20px;height:20px;margin:0;transform:none;accent-color:#f2894b}
+      .staticrypt-body .staticrypt-form .staticrypt-decrypt-button{height:50px;padding:0 16px;border-radius:14px;background:#f2894b;color:#1d0f06;font:inherit;font-size:15px;font-weight:600;text-transform:none;-webkit-appearance:none;box-shadow:0 6px 16px rgba(242,137,75,.3);transition:transform .25s cubic-bezier(.2,.9,.25,1.15)}
+      .staticrypt-body .staticrypt-form .staticrypt-decrypt-button:hover{transform:translateY(-1px)}
+      .staticrypt-body .staticrypt-form .staticrypt-decrypt-button:focus-visible,.staticrypt-body .staticrypt-remember input:focus-visible{outline:2px solid #f2894b;outline-offset:3px}
+      .staticrypt-body .staticrypt-spinner{border-color:rgba(255,255,255,.2);border-right-color:#f2894b}
+      @keyframes lock-in{from{opacity:0;transform:scale(.96)}}
+      @media (prefers-reduced-motion:reduce){.staticrypt-body *{animation:none!important;transition:none!important}}
+      @media (max-height:460px){.staticrypt-body .staticrypt-instructions::before{display:none}.staticrypt-body .staticrypt-form{padding-top:20px}}
+    </style>
+    <!-- /lock look -->
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#06222b" />
     <link rel="icon" type="image/png" href="/lagoon/icons/icon-192.png" />

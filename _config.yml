@@ -55,6 +55,10 @@ defaults:
     values:
       sitemap: false
   - scope:
+      path: "lenza-lenta-saga"
+    values:
+      sitemap: false
+  - scope:
       path: "lagoon"
     values:
       sitemap: false
