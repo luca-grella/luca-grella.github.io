@@ -1,7 +1,7 @@
 // Main page service worker: network first, cache as offline fallback, for the main page, Contacts and Portfolio.
 // Its scope is the whole site, but every private page and app has its own worker with a narrower scope, which wins.
 // Bump CACHE on every release.
-const CACHE = 'main-v9';
+const CACHE = 'main-v10';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-180.png', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon.svg'];
 // Contacts and Portfolio open offline too (Luca, 23 Nov 2026): their pages and main files are kept at install, so one
 // online visit of the main page is enough; anything else under these folders is kept as it loads.
