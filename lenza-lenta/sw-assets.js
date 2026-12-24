@@ -22,5 +22,11 @@ self.SW_ASSETS = [
  "icons/icon-192.png",
  "icons/icon-512.png",
  "icons/icon-maskable-512.png",
- "icons/icon.svg"
+ "icons/icon.svg",
+ "assets/models/boat.glb",
+ "assets/models/body-blender-f.glb",
+ "assets/models/body-blender.glb",
+ "assets/models/dock.glb",
+ "assets/models/reef.glb",
+ "assets/models/rocks.glb"
 ];

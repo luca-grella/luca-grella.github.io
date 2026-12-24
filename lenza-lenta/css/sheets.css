@@ -490,10 +490,10 @@
 .set-ic .ic { width: 30px; height: 30px; }
 .set-k { display: flex; flex-direction: column; min-width: 86px; font-weight: 800; font-size: 15.5px; }
 .set-k small { font-size: 12.5px; font-weight: 700; line-height: 1.25; }
-.set-row .switch { margin-left: auto; }
-/* [r2-gameplay] a switch row keeps its label and switch on one line (long descriptions wrap inside the label) */
-.set-row:has(> .switch) { flex-wrap: nowrap; }
-.set-row:has(> .switch) .set-k { flex: 1 1 auto; min-width: 0; }
+.set-row .switch, .set-row .set-name, .set-row .set-home { margin-left: auto; flex: none; }
+/* [r2-gameplay] a row with a switch or a small button keeps it on the same line as its label (long descriptions wrap inside the label) */
+.set-row:has(> .switch, > .set-name, > .set-home) { flex-wrap: nowrap; }
+.set-row:has(> .switch, > .set-name, > .set-home) .set-k { flex: 1 1 auto; min-width: 0; }
 /* [r61] save slots: the button stays on the right of its game */
 .slot-row { flex-wrap: nowrap; }
 .slot-row .set-k { flex: 1 1 auto; min-width: 0; }
