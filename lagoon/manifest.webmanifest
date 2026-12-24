@@ -1,0 +1,18 @@
+{
+  "id": "/lagoon/threejs/",
+  "name": "Lagoon Drop-off",
+  "short_name": "Lagoon",
+  "description": "A 3D tropical lagoon to swim through. Una laguna tropicale in 3D da attraversare a nuoto.",
+  "lang": "en",
+  "start_url": "/lagoon/threejs/",
+  "scope": "/lagoon/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06222b",
+  "theme_color": "#06222b",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
