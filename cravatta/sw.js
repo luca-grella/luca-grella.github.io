@@ -1,8 +1,9 @@
 // Tie tutorial service worker (/cravatta/): network first, cache as offline fallback (same pattern as /onepiece/sw.js).
 // Bump CACHE on every release.
-const CACHE = 'cravatta-v1';
+const CACHE = 'cravatta-v2';
 const LIBS = ['https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap'];
-const SHELL = ['./', './manifest.webmanifest', './icons/icon.svg', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
+const SHELL = ['./', './manifest.webmanifest', './icons/icon.svg', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
+  './lib/three.module.min.js', './lib/three.core.js'];
 const SCOPE = new URL('./', location).href;
 const CROSS = ['https://fonts.googleapis.com/', 'https://fonts.gstatic.com/'];
 
