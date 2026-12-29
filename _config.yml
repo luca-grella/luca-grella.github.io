@@ -99,6 +99,10 @@ defaults:
     values:
       sitemap: false
   - scope:
+      path: "cravatta"
+    values:
+      sitemap: false
+  - scope:
       path: "lenza-lenta"   # published by the private lenza-lenta repo (encrypted), since 21 Nov 2026
     values:
       sitemap: false

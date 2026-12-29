@@ -1,0 +1,19 @@
+{
+  "id": "/cravatta/",
+  "name": "Cravatta",
+  "short_name": "Cravatta",
+  "description": "Come fare il nodo alla cravatta sul braccio, passo per passo.",
+  "lang": "it",
+  "start_url": "/cravatta/",
+  "scope": "/cravatta/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [
+    { "src": "/cravatta/icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "/cravatta/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/cravatta/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/cravatta/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/cravatta/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
